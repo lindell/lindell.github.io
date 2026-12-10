@@ -1,7 +1,6 @@
 {
   "name": "lindell.github.io",
   "version": "1.0.0",
-  "type": "module",
   "description": "",
   "main": "index.js",
   "scripts": {
@@ -22,8 +21,5 @@
     "fs-extra": "^10.1.0",
     "html-minifier": "^4.0.0",
     "jsonresume-theme-paper-plus-plus": "^0.6.0"
-  },
-  "devDependencies": {
-    "cf": "^1.0.0"
   }
 }
