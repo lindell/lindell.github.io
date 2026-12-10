@@ -1,10 +1,10 @@
-const resume = require("./resume/resume.json");
-const resumeGenerator = require("jsonresume-theme-paper-plus-plus");
-const minify = require("html-minifier").minify;
-const fs = require("fs");
-const fse = require("fs-extra");
-const path = require("path");
+import fs from "fs";
+import path from "path";
+import fse from "fs-extra";
+import resumeGenerator from "jsonresume-theme-paper-plus-plus";
+import { minify } from "html-minifier";
 
+const resume = JSON.parse(fs.readFileSync("./resume/resume.json", "utf8"));
 const buildDir = "build";
 
 const html = resumeGenerator.render(resume);
